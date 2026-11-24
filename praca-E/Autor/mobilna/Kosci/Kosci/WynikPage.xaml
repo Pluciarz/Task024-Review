@@ -1,0 +1,33 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Kosci.WynikPage"
+             Title="Losowanie"
+             Padding="10">
+    
+    
+    <Grid RowDefinitions="*, Auto" >
+        <VerticalStackLayout Grid.Row="0">
+        <Label HorizontalTextAlignment="Center" FontSize="20" Text="{Binding Wynik, StringFormat='Wylosowana wartość: {0}'}"></Label>
+            
+            <Grid RowDefinitions="Auto, Auto">
+                <HorizontalStackLayout Grid.Row="0" HorizontalOptions="Center">
+                    <Image IsVisible="{Binding Widocznosc1}" HeightRequest="120" Source="{Binding Kosc1}"></Image>
+                    <Image IsVisible="{Binding Widocznosc2}" HeightRequest="120" Source="{Binding Kosc2}"></Image>
+                    <Image IsVisible="{Binding Widocznosc3}" HeightRequest="120" Source="{Binding Kosc3}"></Image>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout Grid.Row="1" HorizontalOptions="Center" >
+                    <Image IsVisible="{Binding Widocznosc4}" HeightRequest="120" Source="{Binding Kosc4}"></Image>
+                    <Image IsVisible="{Binding Widocznosc5}" HeightRequest="120" Source="{Binding Kosc5}"></Image>
+                    <Image IsVisible="{Binding Widocznosc6}" HeightRequest="120" Source="{Binding Kosc6}"></Image>
+                </HorizontalStackLayout>
+            </Grid>
+            
+            <Label HorizontalTextAlignment="Center" FontAttributes="Italic" FontSize="11" TextColor="#757575" Text="{Binding Czas, StringFormat='Ostatnia losowanie: {0}'}"></Label>
+
+        </VerticalStackLayout>
+        <Grid ColumnDefinitions="*,*" Grid.Row="1" RowSpacing="10" >
+            <Button Command="{Binding LosujCommand}" Margin="10" BackgroundColor="#512BD4" Grid.Column="0" Text="Losuj ponownie"></Button>
+            <Button Command="{Binding PowrotCommand}" Margin="10" BackgroundColor="#424242" Grid.Column="1" Text="Powrót"></Button>
+        </Grid>
+    </Grid>
+</ContentPage>

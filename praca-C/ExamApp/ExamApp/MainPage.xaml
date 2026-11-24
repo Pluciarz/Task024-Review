@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ExamApp.MainPage"
+             Title="Strona główna">
+
+    <VerticalStackLayout>
+        <Label
+                Text="Iloma kośćmi chcesz rzucić?"
+                Margin="105,5,20,0"
+                FontSize="17"
+                />
+        <Label
+                Text="{Binding Wartosc_suwaka}"
+                Margin="200,0,20,20"
+                FontSize="30"
+                
+                />
+        <Slider
+            Value="{Binding Wartosc_suwaka}"
+            Maximum="9"
+            Minimum="1"
+            />
+        <Label
+            Text="Uwzględniać wartość zero?"
+            Margin="20,20,0,0"
+            />
+        <Switch
+            Margin="0,0,335,0"
+            IsEnabled="True"
+            />
+        <Button
+            Text="Rzuć kośćmi"
+            Command="{Binding RzutCommand}"
+            Margin="10,0,10,0"
+            />
+    </VerticalStackLayout>
+
+</ContentPage>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Egzamin/Egzamin.csproj" />
+  <Project Path="Testy/Testy.csproj" Id="b9f1b14e-fc40-45a0-ba4e-7e7878679d35" />
+</Solution>

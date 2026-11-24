@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AppKonsolowa/AppKonsolowa.csproj" Id="c987d773-47af-41a8-b631-397965aadd95" />
+  <Project Path="ExamApp/ExamApp.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="testy/testy.csproj" Id="fe86d1bf-ce11-4759-8b88-65d5829a58b6" />
+</Solution>

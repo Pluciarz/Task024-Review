@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ExamApp.MainPage"
+             Title="Strona główna">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+
+
+            <Label
+                Text="Iloma kośćmi chcesz rzucić"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2" />
+            <Label
+                Text="1"
+                x:Name="liczbaKosci"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Slider x:Name="liczbaKosciSlider"  Margin="10, 0, 0, 0" 
+  Width="100"
+  Value="50" Minimum="1" Maximum="9" 
+                    ValueChanged="sliderChange"
+                    />
+            <Label x:Name="CountZero" Text="Uwzględniać wartość zero?"></Label>
+
+            <Switch HorizontalOptions="Start"></Switch>
+
+            <Button
+                x:Name="ThrowBtn"
+                Text="Rzuć kośćmi" 
+                Clicked="OnThrowClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

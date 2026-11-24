@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+             xmlns:viewmodels="clr-namespace:ExamApp.ViewModels" 
+             x:DataType="viewmodels:MainViewModel"
+             x:Class="ExamApp.MainPage"
+             Title="Strona Główna"
+             >
+                
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label Text="Iloma kośćmi chcesz rzucic?"></Label>
+            <Label Text="{Binding Ilosckosci}"></Label>
+            <Slider Minimum="1" Maximum="9" Value="{Binding Sliderwartosc}"></Slider>
+            <Label Text="Uwzględniać warość zerp?"></Label>
+            <Switch IsToggled="{Binding Wartosczero}" ></Switch>
+            <Button Text="Rzuć koścmi" Command="{Binding RzucCommand}"></Button>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

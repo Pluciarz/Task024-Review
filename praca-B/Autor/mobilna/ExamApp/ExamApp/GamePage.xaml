@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ExamApp.GamePage"
+             Title="Losowanie">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <HorizontalStackLayout>
+                <Image Source="kosc0.png" x:Name="obraz1"></Image>
+                <Image Source="kosc0.png" x:Name="obraz2"></Image>
+                <Image Source="kosc0.png" x:Name="obraz3"></Image>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout>
+                <Image Source="kosc0.png" x:Name="obraz4"></Image>
+                <Image Source="kosc0.png" x:Name="obraz5"></Image>
+                <Image Source="kosc0.png" x:Name="obraz6"></Image>
+            </HorizontalStackLayout>
+
+
+
+            <Label Text="Wylosowana wartość: ">
+                </Label>
+
+            <Button
+                x:Name="Backbtn"
+                Text="Powrót" 
+                Clicked="OnBackClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

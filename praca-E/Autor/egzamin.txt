@@ -1,0 +1,4 @@
+Windows 11 pro
+Visual Studio 
+Emulator systemu android
+C# 
